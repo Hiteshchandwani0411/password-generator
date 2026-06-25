@@ -1,16 +1,68 @@
-# React + Vite
+# Password Generator
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A simple and intuitive password generator built with React and Vite. Generate secure passwords with customizable options to meet your security needs.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Random Password Generation**: Instantly generate random passwords with a single click
+- **Adjustable Length**: Control password length from 6 to 100 characters using a slider
+- **Include Numbers**: Toggle to add digits (0-9) to your generated passwords
+- **Include Special Characters**: Toggle to include special characters (!@#$%^&*()[]) for enhanced security
+- **Copy to Clipboard**: One-click copy button to easily copy generated passwords to your clipboard
+- **Real-time Generation**: Passwords automatically regenerate whenever you adjust the settings
+- **Clean UI**: Modern, dark-themed interface built with Tailwind CSS
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **React 19**: Component-based UI framework
+- **Vite 8**: Fast build tool and development server
+- **Tailwind CSS 4**: Utility-first CSS framework
+- **Oxlint**: Fast linter for code quality
 
-## Expanding the Oxlint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+### Prerequisites
+- Node.js (v14 or higher)
+- npm or yarn
+
+### Installation
+
+```bash
+npm install
+```
+
+### Development
+
+```bash
+npm run dev
+```
+
+The app will be available at `http://localhost:5174/` (or another port if 5174 is in use).
+
+### Build
+
+```bash
+npm run build
+```
+
+### Preview
+
+```bash
+npm run preview
+```
+
+## How to Use
+
+1. Open the app in your browser
+2. Adjust the password length using the slider (default: 8 characters)
+3. Check the "Numbers" checkbox to include digits
+4. Check the "Characters" checkbox to include special characters
+5. Click the "Copy" button to copy the password to your clipboard
+6. Repeat as needed to generate new passwords
+
+## Scripts
+
+- `npm run dev` - Start the development server
+- `npm run build` - Build for production
+- `npm run preview` - Preview the production build
+- `npm run lint` - Run Oxlint code quality checks
